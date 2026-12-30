@@ -14,6 +14,7 @@ I'm passionate about software development, web development and mobile applicatio
 
 ### 🚀 Academic Projects
 - **MySebenarnya:** Fake News Verification Website (Laravel, PHP, MySQL)
+- - **Jahit.Co:** Tailoring Order and Management System Website (Laravel, PHP, MySQL)
 - **UMPGo:** Mobile Application (Flutter, MySQL)
 - **MyPetakom:** Merit Calculation System (PHP, MySQL)
 
